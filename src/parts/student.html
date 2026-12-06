@@ -1,0 +1,83 @@
+
+    <div class="top rise">
+      <div class="crumb">Dashboard <span aria-hidden="true">/</span> <b>Overview</b></div>
+      <div class="pill"><i></i>Sample data. Real progress appears once your mentor logs sessions.</div>
+    </div>
+
+    <section class="hello rise" style="animation-delay:.05s">
+      <div class="eyebrow" id="date"></div>
+      <h1><span id="greet">Welcome</span>, <em id="name">Student</em>.</h1>
+      <p>Here is what you are building right now, and what comes next.</p>
+    </section>
+
+    <section class="card hero sm rise" style="animation-delay:.12s" aria-labelledby="curName">
+      <div class="l">
+        <div class="hhead">
+          <span class="label">Currently developing</span>
+          <span class="chip" id="curArea">Communication</span>
+        </div>
+        <div class="htitle"><h2 id="curName">Speak</h2><span class="lvlpill" id="curLvlPill">Growing</span></div>
+        <p class="blurb" id="curBlurb"></p>
+        <div class="hfacts" role="list" aria-label="Skill details">
+          <div role="listitem"><span>Sessions</span><b id="hfS">3 of 6</b></div>
+          <div role="listitem"><span>Practice time</span><b id="hfT">2h 10m</b></div>
+          <div role="listitem"><span>Last session</span><b id="hfL">Yesterday</b></div>
+        </div>
+        <div class="hnext">
+          <div class="nx"><span class="label">Next milestone <em id="curMs">2 of 5</em></span><b id="curNext"></b></div>
+          <div class="btns">
+            <button class="btn pri" data-soon="Sessions open once your first class is scheduled.">Continue learning</button>
+            <button class="btn" data-soon="Your notebook pages will live here.">Open notebook</button>
+          </div>
+        </div>
+      </div>
+      <div class="r compact">
+        <div class="ring" role="img" id="ringLabel">
+          <svg viewBox="0 0 160 160" aria-hidden="true"><circle class="trk" cx="80" cy="80" r="70" fill="none" stroke-width="10"/><circle class="bar" id="bar" cx="80" cy="80" r="70" fill="none" stroke-width="10" stroke-dasharray="439.8" stroke-dashoffset="439.8"/></svg>
+          <div class="c"><b><span id="curPc">0</span><sup>%</sup></b><span id="curLevel">Growing</span></div>
+        </div>
+        <div class="lvtrack" aria-hidden="true"><div class="lvbar"><i id="lv0"></i><i id="lv1"></i><i id="lv2"></i></div><div class="lvlab"><span>Starting</span><span>Growing</span><span>Confident</span></div></div>
+      </div>
+    </section>
+
+    <section class="card xpbar rise" id="xpO" style="animation-delay:.14s" aria-label="Your XP and level"></section>
+
+    <section class="card classbar rise" style="animation-delay:.15s" aria-label="Live class">
+      <span class="ldot" id="cbDot" aria-hidden="true"></span>
+      <div class="t"><b id="cbTxt">No class is live right now</b><span class="s" id="cbSub"></span></div>
+      <button type="button" class="btn pri" id="cbBtn">Join class</button>
+    </section>
+
+    <section class="stats rise" style="animation-delay:.18s" aria-label="This month">
+      <div class="card stat"><span class="label">Sessions this month</span><b>6<small> / 10</small></b><span>On track for the camp finale</span></div>
+      <div class="card stat"><span class="label">Notebook pages</span><b>14</b><span>Pages filled in your own words</span></div>
+      <div class="card stat"><span class="label">Bugs fixed</span><b>9</b><span>Every stuck moment counts</span></div>
+    </section>
+
+    <div class="sec rise" style="animation-delay:.22s"><h2>Your journey</h2><span>Learn, build, show, keep</span></div>
+    <section class="trio rise" style="animation-delay:.34s">
+      <div class="card pane">
+        <h3>Skill map</h3>
+        <svg class="radar" id="radar" viewBox="0 0 340 290" role="img" aria-label="Radar chart of five skills"></svg>
+      </div>
+      <div class="card pane">
+        <h3>Programme path</h3>
+        <ol class="steps">
+          <li class="done"><div class="dot">&#10003;</div><div><b>Learn</b><span>Core ideas, taught by your mentor</span></div></li>
+          <li class="now"><div class="dot">2</div><div><b>Build</b><span>Make something real, in a team</span></div></li>
+          <li><div class="dot">3</div><div><b>Show</b><span>Hackathon finale in front of guests</span></div></li>
+          <li><div class="dot">4</div><div><b>Keep</b><span>Certificate listing your real proof</span></div></li>
+        </ol>
+      </div>
+      <div class="card pane">
+        <h3>Up next</h3>
+        <ul class="list">
+          <li><div class="ico"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg></div><div><b>Next session</b><span>Not scheduled yet</span></div></li>
+          <li><div class="ico"><svg viewBox="0 0 24 24"><path d="M6 21V4M6 5h11l-2 4 2 4H6"/></svg></div><div><b>Hackathon finale</b><span>Date to be announced</span></div></li>
+        </ul>
+        <div class="mentor"><div class="avatar">?</div><div><b>Your mentor</b><span>Assigned after your first session</span></div></div>
+      </div>
+    </section>
+
+    <div class="foot"><span class="pill"><i></i>Sample data</span>Numbers on this page are placeholders for design. They will show your real progress later.</div>
+  

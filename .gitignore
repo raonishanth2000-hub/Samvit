@@ -1,0 +1,5 @@
+src/dash_*.html
+src/site.html
+src/index.html
+*.bak*
+.DS_Store
